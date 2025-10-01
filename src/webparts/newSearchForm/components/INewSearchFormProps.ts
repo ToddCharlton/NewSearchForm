@@ -1,7 +1,7 @@
 import { WebPartContext } from '@microsoft/sp-webpart-base';
 import { IPickerTerms } from "@pnp/spfx-controls-react/lib/TaxonomyPicker";
 
-export interface IUsaCitizenshipFormProps {
+export interface INewSearchFormProps {
   description: string;
   context: WebPartContext;
   isDarkTheme: boolean;

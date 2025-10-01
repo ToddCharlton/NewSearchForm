@@ -1,6 +1,6 @@
 import * as React from 'react';
-import styles from './UsaCitizenshipForm.module.scss';
-import { IUsaCitizenshipFormProps,IPlayWithTaxonomyState } from './IUsaCitizenshipFormProps';
+import styles from './NewSearchForm.module.scss';
+import { INewSearchFormProps,IPlayWithTaxonomyState } from './INewSearchFormProps';
 // import "@pnp/polyfill-ie11";
 import { sp } from '@pnp/sp';
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -11,10 +11,10 @@ import { IPickerTerms, TaxonomyPicker } from "@pnp/spfx-controls-react/lib/Taxon
 
 //create array
 
-export default class UsaCitizenshipForm extends React.Component<IUsaCitizenshipFormProps, IPlayWithTaxonomyState> {
+export default class NewSearchForm extends React.Component<INewSearchFormProps, IPlayWithTaxonomyState> {
 
 
-  constructor(props: IUsaCitizenshipFormProps) {
+  constructor(props: INewSearchFormProps) {
     super(props);
 
     this.state = {
@@ -160,7 +160,7 @@ private resetForm() {
     console.log(selectedTerm);
     this.setState({documentType: selectedTerm});
   }
-  public render(): React.ReactElement<IUsaCitizenshipFormProps> {
+  public render(): React.ReactElement<INewSearchFormProps> {
     const {
       isDarkTheme,
       hasTeamsContext,
@@ -172,7 +172,7 @@ private resetForm() {
     
 
     return (
-      <section className={`${styles.usaCitizenshipForm} ${hasTeamsContext ? styles.teams : ''}`}>
+      <section className={`${styles.newSearchForm} ${hasTeamsContext ? styles.teams : ''}`}>
         <div className={styles.welcome}>
         <img alt="" src={isDarkTheme ? require('../assets/welcome-dark.png') : require('../assets/welcome-light.png')} className={styles.welcomeImage} />
         <h2>Hello, {userDisplayName}!</h2>

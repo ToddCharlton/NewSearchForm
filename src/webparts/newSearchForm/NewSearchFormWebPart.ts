@@ -8,22 +8,22 @@ import {
 import { BaseClientSideWebPart } from '@microsoft/sp-webpart-base';
 import { IReadonlyTheme } from '@microsoft/sp-component-base';
 
-import * as strings from 'UsaCitizenshipFormWebPartStrings';
-import UsaCitizenshipForm from './components/UsaCitizenshipForm';
-import { IUsaCitizenshipFormProps } from './components/IUsaCitizenshipFormProps';
+import * as strings from 'NewSearchFormWebPartStrings';
+import NewSearchForm from './components/NewSearchForm';
+import { INewSearchFormProps } from './components/INewSearchFormProps';
 
-export interface IUsaCitizenshipFormWebPartProps {
+export interface INewSearchFormWebPartProps {
   description: string;
 }
 
-export default class UsaCitizenshipFormWebPart extends BaseClientSideWebPart<IUsaCitizenshipFormWebPartProps> {
+export default class NewSearchFormWebPart extends BaseClientSideWebPart<INewSearchFormWebPartProps> {
 
   private _isDarkTheme: boolean = false;
   private _environmentMessage: string = '';
 
   public render(): void {
-    const element: React.ReactElement<IUsaCitizenshipFormProps> = React.createElement(
-      UsaCitizenshipForm,
+    const element: React.ReactElement<INewSearchFormProps> = React.createElement(
+      NewSearchForm,
       {
         description: this.properties.description,
         context: this.context,

@@ -1,10 +1,11 @@
-# usa-citizenship-form
+# new-search-form
 
 ## Summary
 
-Short summary on functionality and used technologies.
+customized PnP search for Sharepoint 365: https://github.com/microsoft-search/pnp-modern-search/releases
 
-[picture of the solution in action, if possible]
+![Screen Recording 2025-10-01 at 11 35 21 AM](https://github.com/user-attachments/assets/a1908476-c225-4413-aeaa-11e3c1630305)
+
 
 ## Used SharePoint Framework Version
 
@@ -23,9 +24,9 @@ Short summary on functionality and used technologies.
 
 ## Solution
 
-| Solution    | Author(s)                                               |
-| ----------- | ------------------------------------------------------- |
-| folder name | Author details (name, company, twitter alias with link) |
+| Solution      | Author(s)                                               |
+| ------------- | ------------------------------------------------------- |
+| NewSearchForm | Todd Charlton for Modtek |
 
 ## Version history
 

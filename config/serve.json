@@ -2,5 +2,5 @@
   "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
   "port": 4321,
   "https": true,
-  "initialPage": "https://modtekshare.sharepoint.com/sites/TechnicalServicesDepartment/_layouts/workbench.aspx"
+  "initialPage": "https://inovarpackaging.sharepoint.com/sites/SOPManagement/_layouts/workbench.aspx"
 }

@@ -1,4 +1,4 @@
-declare interface IUsaCitizenshipFormWebPartStrings {
+declare interface INewSearchFormWebPartStrings {
   PropertyPaneDescription: string;
   BasicGroupName: string;
   DescriptionFieldLabel: string;
@@ -12,7 +12,7 @@ declare interface IUsaCitizenshipFormWebPartStrings {
   AppOutlookEnvironment: string;
 }
 
-declare module 'UsaCitizenshipFormWebPartStrings' {
-  const strings: IUsaCitizenshipFormWebPartStrings;
+declare module 'NewSearchFormWebPartStrings' {
+  const strings: INewSearchFormWebPartStrings;
   export = strings;
 }

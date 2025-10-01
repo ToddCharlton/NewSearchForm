@@ -8,12 +8,12 @@
       "@microsoft/teams-js": "2.4.1"
     },
     "version": "1.16.1",
-    "libraryName": "usa-citizenship-form",
+    "libraryName": "new-search-form",
     "libraryId": "c87394d9-2eb5-4d93-aade-e671f20c6216",
     "environment": "spo",
     "packageManager": "npm",
-    "solutionName": "usa-citizenship-form",
-    "solutionShortDescription": "usa-citizenship-form description",
+    "solutionName": "new-search-form",
+    "solutionShortDescription": "new-search-form description",
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,
     "componentType": "webpart"
